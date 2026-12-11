@@ -1,0 +1,24 @@
+{
+  "name": "com.ram.frame-probe",
+  "version": "1.0.0",
+  "displayName": "Frame Probe",
+  "description": "Lightweight VR/URP performance profiler and editor auditing tools for Unity 6. Self-installing development-only frame logger (CPU, GPU, draw calls, memory, 1% low) with label seams, plus SceneCostReport and EmbeddedModelTextures extractor for glTF/GLB assets.",
+  "unity": "6000.0",
+  "keywords": [
+    "vr",
+    "xr",
+    "performance",
+    "profiler",
+    "urp",
+    "gltf",
+    "editor"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.4",
+    "com.unity.ugui": "2.0.0"
+  },
+  "license": "MIT"
+}
